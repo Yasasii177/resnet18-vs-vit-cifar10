@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+envs/
+
+# CIFAR-10 dataset (downloaded automatically by torchvision)
+data/*
+!data/.gitkeep
+cifar-10-python/
+
+# Trained weights (reproduce them with src/train_*.py)
+models/*.pth
+models/*.pt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
